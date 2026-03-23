@@ -1,0 +1,10 @@
+<h1>user delete</h1>
+<form method="POST">
+    {% csrf_token %}
+
+{{ user.name }}
+{{ user.age }}
+{{ user.email }}
+
+<button type="submit"></button>
+</form>
